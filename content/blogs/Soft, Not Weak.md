@@ -1,7 +1,7 @@
 ---
 title: Soft, Not Weak
 slug: soft-not-weak
-date: 2026-10-28
+date: Dec 12, 2026
 excerpt: Kindness needs a boundary
 category: learning
 topic: life lesson

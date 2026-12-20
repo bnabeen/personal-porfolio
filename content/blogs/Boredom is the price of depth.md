@@ -8,7 +8,7 @@ topic: life lesson
 readTime: 2 min read
 author: Nabeen Budha
 ---
-![Blue](/images/gradient.jpg)
+![Blue](/images/gradient8.jpg)
 Good things are usually boring.
 
 Reading books or essays, studying without being distracted, writing articles, attending lectures or courses, doing the office work, etc. Doing these things needs constant effort and attention, and we want to quit them. But over time, if we keep doing them with focus and constant effort, we can become very good at them.
